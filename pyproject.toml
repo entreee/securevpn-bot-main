@@ -1,0 +1,18 @@
+[project]
+name = "securevpn-bot-main"
+version = "0.1.0"
+description = "Main Telegram bot for SecureVPN"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # securevpn-shared should be installed locally: pip install -e ../securevpn-shared
+    "aiogram",
+    "httpx",
+    "loguru",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
